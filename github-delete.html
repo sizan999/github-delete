@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>github delete</title>
+</head>
+<body>
+    <h1>My secret info</h1>
+    <input id="input-delete" placeholder="Write Delete" type="text">
+    <button id="btn-delete" disabled>Delete</button>
+    <script>
+        document.getElementById('input-delete').addEventListener('keyup',function(event){
+            const text = event.target.value;
+            // console.log('user is typing',text)
+            const BtnDelete = document.getElementById('btn-delete');
+
+            if(text == 'delete'){
+                 console.log('delete typed')
+                 BtnDelete.removeAttribute('disabled')
+            }
+            else{
+                console.log('something else')
+                BtnDelete.setAttribute('disabled',true)
+            }
+        })
+    </script>
+</body>
+</html>
